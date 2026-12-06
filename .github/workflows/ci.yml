@@ -28,6 +28,7 @@ jobs:
       - name: Lint with Ruff
         run: |
           ruff check .
+          ruff check --fix
 
       - name: Test with pytest
         run: |
